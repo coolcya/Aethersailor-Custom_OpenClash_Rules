@@ -2,8 +2,7 @@
   "repository": "Aethersailor/Custom_OpenClash_Rules",
   "branch": "main",
   "ref_aliases": [
-    "main",
-    "refs/heads/main"
+    "main"
   ],
   "public_roots": [
     "cfg",
@@ -11,8 +10,7 @@
     "overwrite",
     "rule",
     "script",
-    "shell",
-    "wiki"
+    "shell"
   ],
   "deferred_sources": [
     "rule/Custom_Direct.list",
@@ -20,6 +18,7 @@
     "rule/Steam_CDN.list",
     "rule/Encrypted_DNS.list",
     "rule/Game_Download_CDN.list",
+    "rule/Tailscale_STUN.list",
     "rule/game_rule/Battlefield-1/Battlefield-1_Windows-PC_Africa.list",
     "rule/game_rule/Battlefield-1/Battlefield-1_Windows-PC_All-Servers.list",
     "rule/game_rule/Battlefield-1/Battlefield-1_Windows-PC_Americas.list",
@@ -45,15 +44,7 @@
   ],
   "snapshot_deferred_inputs": [
     "py/generate_rules.py",
-    "py/generate_stash_configs.py",
-    "cfg/Custom_Clash.ini",
-    "cfg/Custom_Clash_Fallback.ini",
-    "cfg/Custom_Clash_Lite.ini",
-    "cfg/Custom_Clash_Lite_Fallback.ini",
-    "cfg/Custom_Clash_GFW.ini",
-    "cfg/Custom_Clash_GFW_Fallback.ini",
-    "cfg/Custom_Clash_Full.ini",
-    "cfg/Custom_Clash_Full_Fallback.ini"
+    "cfg/Custom_Clash.ini"
   ],
   "generated_suffixes": [
     "Domain.yaml",
